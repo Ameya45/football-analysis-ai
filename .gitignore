@@ -1,0 +1,19 @@
+.venv/ 
+__pycache__/ 
+*.pkl 
+*.pt 
+*.mp4 
+*.avi 
+*.zip 
+*.jpg 
+*.jpeg 
+*.png 
+input_vidoes/ 
+output_videos/ 
+progress track/ 
+runs/ 
+stubs/ 
+training/ 
+videos/ 
+txt 
+yolov8x.pt 
